@@ -13,7 +13,7 @@
       <title>SciTech Brief</title>
       <link>https://www.spreaker.com/podcast/scitech-brief--6846358</link>
     </image>
-    <lastBuildDate>Wed, 25 Nov 2026 00:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 09:02:23 +0000</lastBuildDate>
     <itunes:author>@LocutorCo</itunes:author>
     <itunes:owner>
       <itunes:name>@LocutorCo</itunes:name>
@@ -25,6 +25,7 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>5aec10b1-bc57-5542-af90-0562811df24e</podcast:guid>
+    <podcast:locked owner="scitech@locutor.co">yes</podcast:locked>
     <podcast:txt purpose="ai-content">true</podcast:txt>
     <itunes:type>episodic</itunes:type>
     <podcast:funding url="https://www.spreaker.com/podcast/scitech-brief--6846358/support?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rss">Support the podcast!</podcast:funding>
